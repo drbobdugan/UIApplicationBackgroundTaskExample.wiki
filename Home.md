@@ -6,7 +6,7 @@ A minimized project that demonstrates how use `UIApplicationBackgroundTask` and 
 
 <img src="http://www.stonehill.edu/compsci/bdugan/UIApplicationBackgroundTaskExample/screenshot.png" height=500/>
 
-- put the application in the background (e.g. press the home button on the ios device)
+- put the application in the background (e.g. press the home button on the iOS device)
 - observe the xcode console output:
 
 <pre>
