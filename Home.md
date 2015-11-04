@@ -1,4 +1,4 @@
-## UIApplicationBackgroundTask
+## UIApplicationBackgroundTaskExample
 
 A minimized project that demonstrates how use `UIApplicationBackgroundTask` and explores the time limits provided by iOS for this type of background task (appears to be 180 seconds with the expiration handler called at ~4 seconds).
 - run the project from xcode on an iOS device
