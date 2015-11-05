@@ -9,6 +9,7 @@ A minimized project that demonstrates how use `UIApplicationBackgroundTask` and 
 - put the application in the background (e.g. press the home button on the iOS device)
 - observe the xcode console output:
 
+
     2015-11-04 13:04:11.435 UIApplicationBackgroundTaskExample[1146:257819] -[AppDelegate application:didFinishLaunchingWithOptions:]
     2015-11-04 13:04:11.469 UIApplicationBackgroundTaskExample[1146:257819] -[AppDelegate applicationDidBecomeActive:]
     2015-11-04 13:04:14.201 UIApplicationBackgroundTaskExample[1146:257819] -[AppDelegate applicationWillResignActive:]
